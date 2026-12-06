@@ -113,3 +113,13 @@ h1 span { color: #9ec2ff; }
   .card-grid { grid-template-columns: 1fr; }
   .footer { flex-direction: column; gap: 4px; }
 }
+
+/* ID selectors for website sections */
+#home,
+#about,
+#education,
+#skills,
+#goals {
+  scroll-margin-top: 20px;
+}
+
